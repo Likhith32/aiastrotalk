@@ -1,0 +1,23 @@
+# Checker Report
+    
+## Validation
+Total Chats Evaluated: 3
+Valid Chats: 3
+Malformed Chats: 0
+
+## Statistics (Valid Chats)
+Average Turns: 3.00
+Average Words: 58.67
+Average Tokens: 72.00
+
+## Duplicates
+Exact Duplicates: 0
+Near Duplicates (>90% similarity): 0
+
+## Safety
+Safe Chats: 2
+Flagged Chats: 1
+
+## Split
+Training Set: 1
+Test Set: 1

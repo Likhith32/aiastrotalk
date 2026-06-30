@@ -1,0 +1,10 @@
+openai
+python-dotenv
+pandas
+scikit-learn
+rapidfuzz
+jsonlines
+tiktoken
+tqdm
+tabulate
+tenacity
